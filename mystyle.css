@@ -1,0 +1,150 @@
+
+        #uploadedImage {
+            max-width: 100px;
+           
+        }
+/* =========================
+   전체 바디
+========================= */
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: #FCFAFF;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+/* =========================
+   제목
+========================= */
+h1 {
+    display: inline-block;
+    background-color: #AA7DFF;
+    color: #FFFFFF;
+    padding: 18px 40px;
+    border-radius: 28px;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   부제목
+========================= */
+.subtitle {
+    font-size: 24px;
+    color: #C49DFF;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   안내 박스
+========================= */
+.guide-box {
+    display: inline-block;
+    background-color: #F3ECFF;
+    color: #7A4FFF;
+    padding: 12px 22px;
+    border-radius: 18px;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   파일 업로드
+========================= */
+input[type="file"] {
+    margin: 20px 0;
+}
+
+/* =========================
+   이미지 미리보기
+========================= */
+#preview {
+    margin: 20px 0;
+}
+
+#preview img {
+    max-width: 224px;
+    border-radius: 16px;
+    border: 3px solid #AA7DFF;
+    box-shadow: 0 14px 32px rgba(170, 125, 255, 0.35);
+}
+
+/* =========================
+   결과 리스트 컨테이너
+   (5개씩 2줄)
+========================= */
+#label-container {
+    margin-top: 40px;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    gap: 18px;
+
+    justify-content: center;
+}
+
+/* =========================
+   각 결과 (동그란 타원형)
+========================= */
+#label-container div {
+    height: 56px;
+    min-width: 96px;
+    padding: 0 26px;
+
+    border-radius: 9999px;
+    font-size: 25px;
+
+    background-color: rgba(170, 125, 255, 0.3);
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    white-space: nowrap;
+
+    box-shadow: 0 4px 10px rgba(170, 125, 255, 0.25);
+
+    transition: background-color 0.2s ease,
+                box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* =========================
+   가장 높은 결과 강조
+========================= */
+#label-container div:first-child {
+    background-color: #AA7DFF;
+    box-shadow: 0 8px 20px rgba(170, 125, 255, 0.45);
+}
+
+/* =========================
+   모바일 대응
+========================= */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+        padding: 14px 28px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    .guide-box {
+        font-size: 18px;
+    }
+
+    #label-container {
+        grid-template-columns: repeat(3, auto);
+        gap: 12px;
+    }
+
+    #label-container div {
+        height: 46px;
+        min-width: 80px;
+        font-size: 20px;
+    }
+}
